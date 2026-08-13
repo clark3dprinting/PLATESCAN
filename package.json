@@ -1,0 +1,24 @@
+{
+  "name": "plate-scan",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Local driveway ALPR — Detector, Verifier, and Auditor. Created by Crossley Clark.",
+  "author": {
+    "name": "Crossley Clark"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "dev": "vite",
+    "alpr": "bash server/start.sh",
+    "alpr:win": "server\\start.bat",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "tesseract.js": "^5.1.1"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
